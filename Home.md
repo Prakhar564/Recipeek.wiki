@@ -8,7 +8,7 @@ innovative project leverages artificial intelligence to provide personalized rec
 recommendations based on your pantry, dietary preferences, and culinary skill level
 
 ## Roles
-- Project Lead:Prakhar Agarrwal
+- Project Lead:
 - Development Lead:
 - Architect:
 - Developers:
