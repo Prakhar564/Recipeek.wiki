@@ -9,14 +9,14 @@ recommendations based on your pantry, dietary preferences, and culinary skill le
 
 ## Roles
 - Project Lead: Prakhar Agarwal
-- Development Lead: Yu-Chen Fan
+- Development Lead: Yu-Cheng Fan
 - Architect: Sijie
-- Developers: Yu-Chen Fan, Sijie
+- Developers: Yu-Cheng Fan, Sijie
 - DevOps lead: Sijie
 - Test Lead: Sarthak 
-- UX Designer: Yu-Chen Fan, Sijie
-- Risk Management: Yu-Chen Fan, Sijie, Sarthak Tejale
-- Requirements Engineer: Prakhar Agarwal,Yu-Chen Fan, Sijie, Sarthak Tejale
+- UX Designer: Yu-Cheng Fan, Sijie
+- Risk Management: Yu-Cheng Fan, Sijie, Sarthak Tejale
+- Requirements Engineer: Prakhar Agarwal,Yu-Cheng Fan, Sijie, Sarthak Tejale
 
 ## Communications Plan
 
