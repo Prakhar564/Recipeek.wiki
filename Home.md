@@ -8,11 +8,11 @@ innovative project leverages artificial intelligence to provide personalized rec
 recommendations based on your pantry, dietary preferences, and culinary skill level
 
 ## Roles
-- Project Lead:Prakhar Agarwal
-- Development Lead:Yu-Chen Fan
-- Architect:Sijie
-- Developers:Yu-Chen Fan,Sijie
-- DevOps lead:Sijie
+- Project Lead: Prakhar Agarwal
+- Development Lead: Yu-Chen Fan
+- Architect: Sijie
+- Developers: Yu-Chen Fan, Sijie
+- DevOps lead: Sijie
 - Test Lead:Sarthak 
 - UX Designer:Yu-Chen Fan,Sijie
 - Risk ManagementYu-Chen Fan,Sijie,Sarthak Tejale
