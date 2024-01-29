@@ -8,8 +8,7 @@ innovative project leverages artificial intelligence to provide personalized rec
 recommendations based on your pantry, dietary preferences, and culinary skill level
 
 ## Roles
-- Project Lead:
-- Project Manager:
+- Project Lead:Prakhar Agarrwal
 - Development Lead:
 - Architect:
 - Developers:
@@ -45,11 +44,50 @@ Status meetings are meetings where the project manager and/or project leader rep
 
 ## Timeline and Milestones
 
-Look forward for the next 10 to 13 weeks and plan out a set of target milestones (estimated) that the team expects to meet over the duration of the project, culminating in the final presentation at the end of the semester.
+ Here is a sample timeline and milestones for a 13 week capstone project timeline:
+
+Week 1: Project Kickoff
+- Form a team and establish roles 
+- Select the project idea and outline the expected features
+- Set up collaboration tools like GitHub and Trello
+
+Week 3: Core Architecture Finalized 
+- Complete system design and architecture
+- Setup development environment 
+
+Week 5: Core Features Prototype
+- Complete prototype of core recipe recommendation functionality
+- Initial recipe database scraped and processed
+
+Week 7: Alpha Release
+- Initial end-to-end flow ready for trial usage and feedback
+- Includes core features: recipe matching, instructions, grocery integration
+
+Week 9: Feature Freeze
+- Complete feature development based on feedback
+- Fix bugs and stabilize alpha release
+
+Week 11: Beta Release
+- Full end-to-end flow stress testing completed
+- Address bugs identified and finalize optimization
+
+Week 13: Final Release
+- Complete documentation and final presentation prep
+- Customer demo, feedback collection, and next steps proposal
 
 ## Risks
-Describe any risks that you see for this project, and how they will be track and monitored.
+- Building accurate machine learning models for recipe recommendation - Mitigation: Prototype early and ensure we can get viable accuracy on sample data before fully developing. Monitor model performance closely.
+- Scraping enough recipe data from public sources - Mitigation: Research alternative data sources we can purchase or partner with early if needed.
+- Integrating with grocery/delivery APIs - Mitigation: Mock their APIs during development and have backup direct integrations ready.
+- Meeting aggressive timeline for features - Mitigation: Prioritize ruthlessly, trim non-essential features if needed.
+- Adoption and retention of users - Mitigation: Incorporate feedback early and often to ensure we are solving a real need.
 
 ## Assumptions 
-State any assumptions you have about this project.
+-There is sufficient interest among home cooks for an AI assistant to help with meal planning and preparation. We assume people will find value in personalized recommendations and guidance.
+-Users will be willing to provide access to their recipe collections, previous grocery purchases, and other food preference data in order to get tailored recommendations. Privacy concerns will not be a major barrier.
+-There are enough quality recipe sources available via public APIs or licensing partnerships to power robust food knowledge graphs and recommendation algorithms. We won't have to create recipes from scratch.
+-Computer vision and natural language processing technologies are mature enough to recognize ingredients from food photos and parse recipe ingredient lists with adequate accuracy for our needs.
+-Major grocery delivery providers will have API/SDK availability that enables seamless integration for our virtual cart and checkout capabilities.
+Our target users have a connected kitchen environment with devices like smart screens and appliances that can enable a rich guided cooking experience integrating with our platform.
+-Complementary partner APIs for nutrition tracking, meal planning, smart kitchen appliances etc. will be available to integrate with and enhance our offering.
 
