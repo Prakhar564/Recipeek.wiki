@@ -83,11 +83,11 @@ Week 13: Final Release
 - Adoption and retention of users - Mitigation: Incorporate feedback early and often to ensure we are solving a real need.
 
 ## Assumptions 
--There is sufficient interest among home cooks for an AI assistant to help with meal planning and preparation. We assume people will find value in personalized recommendations and guidance.
--Users will be willing to provide access to their recipe collections, previous grocery purchases, and other food preference data in order to get tailored recommendations. Privacy concerns will not be a major barrier.
--There are enough quality recipe sources available via public APIs or licensing partnerships to power robust food knowledge graphs and recommendation algorithms. We won't have to create recipes from scratch.
--Computer vision and natural language processing technologies are mature enough to recognize ingredients from food photos and parse recipe ingredient lists with adequate accuracy for our needs.
--Major grocery delivery providers will have API/SDK availability that enables seamless integration for our virtual cart and checkout capabilities.
+- There is sufficient interest among home cooks for an AI assistant to help with meal planning and preparation. We assume people will find value in personalized recommendations and guidance.
+- Users will be willing to provide access to their recipe collections, previous grocery purchases, and other food preference data in order to get tailored recommendations. Privacy concerns will not be a major barrier.
+- There are enough quality recipe sources available via public APIs or licensing partnerships to power robust food knowledge graphs and recommendation algorithms. We won't have to create recipes from scratch.
+- Computer vision and natural language processing technologies are mature enough to recognize ingredients from food photos and parse recipe ingredient lists with adequate accuracy for our needs.
+- Major grocery delivery providers will have API/SDK availability that enables seamless integration for our virtual cart and checkout capabilities.
 Our target users have a connected kitchen environment with devices like smart screens and appliances that can enable a rich guided cooking experience integrating with our platform.
--Complementary partner APIs for nutrition tracking, meal planning, smart kitchen appliances etc. will be available to integrate with and enhance our offering.
+- Complementary partner APIs for nutrition tracking, meal planning, smart kitchen appliances etc. will be available to integrate with and enhance our offering.
 
