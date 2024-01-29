@@ -13,10 +13,10 @@ recommendations based on your pantry, dietary preferences, and culinary skill le
 - Architect: Sijie
 - Developers: Yu-Chen Fan, Sijie
 - DevOps lead: Sijie
-- Test Lead:Sarthak 
-- UX Designer:Yu-Chen Fan,Sijie
-- Risk ManagementYu-Chen Fan,Sijie,Sarthak Tejale
-- Requirements Engineer:
+- Test Lead: Sarthak 
+- UX Designer: Yu-Chen Fan, Sijie
+- Risk Management: Yu-Chen Fan, Sijie, Sarthak Tejale
+- Requirements Engineer: Prakhar Agarwal,Yu-Chen Fan, Sijie, Sarthak Tejale
 
 ## Communications Plan
 
