@@ -11,6 +11,7 @@ The solution will be developed as a cloud-based application, accessible via web 
 - APIs:
 
 # Solution Design
+
 ## High-Level Context Diagram
 - Users: Interact with the application through web or mobile interfaces.
 - Application: Hosted on a cloud platform, it processes user inputs (e.g., dietary preferences, available ingredients) to provide recipe recommendations, cooking guidance, and integrates with grocery delivery services.
