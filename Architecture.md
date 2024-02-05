@@ -11,8 +11,12 @@ The solution will be developed as a cloud-based application, accessible via web 
 - APIs:
 
 # Solution Design
-- High-Level Context Diagram:Context diagram showing end users, frontend app, backend API, and external services.
-- Container Diagram:Container diagram displaying the React Native frontend, Flask API backend, Postgres DB, and AWS components.
+## High-Level Context Diagram
+- Users: Interact with the application through web or mobile interfaces.
+- Application: Hosted on a cloud platform, it processes user inputs (e.g., dietary preferences, available ingredients) to provide recipe recommendations, cooking guidance, and integrates with grocery delivery services.
+- External Services: Includes ingredient recognition services and grocery delivery APIs.
+- Data Storage: Stores recipes, user profiles, preferences, and history.
+## Container Diagram:Container diagram displaying the React Native frontend, Flask API backend, Postgres DB, and AWS components.
 
 # Non-Functional Requirements 
 - Usability: Intuitive UI/UX for home cooks with varying technical skill
