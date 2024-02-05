@@ -18,7 +18,8 @@ The solution will be developed as a cloud-based application, accessible via web 
 - External Services: Includes ingredient recognition services and grocery delivery APIs.
 - Data Storage: Stores recipes, user profiles, preferences, and history.
 
-## Container Diagram: Container diagram displaying the React Native frontend, python and Django backend, AWS dbs, and AWS components.
+## Container Diagram
+Container diagram displaying the React Native frontend, python and Django backend, AWS dbs, and AWS components.
 
 # Non-Functional Requirements 
 - Usability: Intuitive UI/UX for home cooks with varying technical skill
