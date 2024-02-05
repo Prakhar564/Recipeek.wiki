@@ -3,7 +3,7 @@ Recipeek is a comprehensive, interactive platform designed to enhance the cookin
 
 The solution will be developed as a cloud-based application, accessible via web and mobile platforms, ensuring availability across different devices and operating systems. It will support multiple user profiles, allowing for a personalized experience for each user based on their preferences, dietary restrictions, and cooking history.
 
-#Technology Stack
+# Technology Stack
 Front-end:React Native
 Backend: Python, Django
 Hosting: AWS EC2, S3, Lambda
