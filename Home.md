@@ -11,12 +11,12 @@ recommendations based on your pantry, dietary preferences, and culinary skill le
 - Project Lead: Prakhar Agarwal
 - Development Lead: Yu-Cheng Fan
 - Architect: Sijie
-- Developers: Yu-Cheng Fan, Sijie
+- Developers: Yu-Cheng Fan, Sijie, Shashank Ramesh Kumar
 - DevOps lead: Sijie
 - Test Lead: Sarthak 
-- UX Designer: Yu-Cheng Fan, Sijie
+- UX Designer: Yu-Cheng Fan, Sijie, Shashank Ramesh Kumar
 - Risk Management: Yu-Cheng Fan, Sijie, Sarthak Tejale
-- Requirements Engineer: Prakhar Agarwal,Yu-Cheng Fan, Sijie, Sarthak Tejale
+- Requirements Engineer: Prakhar Agarwal, Yu-Cheng Fan, Sijie, Sarthak Tejale, Shashank Ramesh Kumar
 
 ## Communications Plan
 
@@ -40,11 +40,11 @@ This recurring meeting schedule provides our distributed team with a mix of stru
 If a problem does arise, never surprise your manager.  Schedule a meeting at his or her earliest convenience.  This section describes how alerts will arise and the governance of when to trigger an alert – usually after a discussion at a working team meeting.
 
 ### Status meetings
-Status meetings are meetings where the project manager and/or project leader reports on status to the instructor.   These will occur weekly over the duration of the project during scheduled class time with the entire team present so they can all speak to any questions of status to the instructor.
+Status meetings are meetings where the project manager and/or project leader report on status to the instructor.   These will occur weekly over the duration of the project during scheduled class time with the entire team present so they can all speak to any questions of status to the instructor.
 
 ## Timeline and Milestones
 
- Here is a sample timeline and milestones for a 13 week capstone project timeline:
+ Here is a sample timeline and milestones for a 13-week capstone project timeline:
 
 Week 1: Project Kickoff
 - Form a team and establish roles 
