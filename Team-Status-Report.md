@@ -21,6 +21,7 @@ Here is an example major feature list for a recipe website project called Recipe
 | User account registration | ✅ | 100% |
 | Login & authentication | ✅ | 100% |
 | Homepage with categories |🔶 | 60% |
+| Dashboard Setup |🔶| 40% |
 | Recipe search |⛔️ | 0% |
 | View recipe details | ⛔️ | 0% |
 | Save recipes to cookbook | ⛔️ | 0% |  
