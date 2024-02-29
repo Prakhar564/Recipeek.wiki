@@ -81,7 +81,7 @@ Here is an example status update for those team members on the Recipeek project:
 
 * **Yu-Chen**: Setup initial backend infrastructure and database. Built API endpoints for account management.
   
-  **Next week:** Add APIs for saving recipes and creating recipes. 
+  **Next week:** Start integrating Ai. 
 
 * **Sijie**: Worked with Yu-Chen on implementing backend authentication and user account APIs.
 
@@ -91,9 +91,9 @@ Here is an example status update for those team members on the Recipeek project:
 
   **Next week:** Automate integration testing and build out the test suite.
 
-* **Shashank**: Assisted with frontend development including styling and theme.
+* **Shashank**: Add APIs for saving recipes and creating recipes
 
-  **Next week**: Create mobile responsive designs for the homepage and recipe pages.
+  **Next week**: Assisted with frontend development including styling and theme.
 
 
 ## Past week team activities:
