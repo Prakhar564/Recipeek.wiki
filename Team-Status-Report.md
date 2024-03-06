@@ -1,5 +1,5 @@
 # Project Reciepeek Status Update
-## MID of Sprint 1
+## End of Sprint 1
 ## Date:  2024-02-22 - 2024-03-06
 ## Major Project Feature Summary:
 
@@ -20,16 +20,11 @@ Here is an example major feature list for a recipe website project called Recipe
 |-|-|-|
 | User account registration | ✅ | 100% |
 | Login & authentication | ✅ | 100% |
-| Homepage with categories |🔶 | 60% |
-| Dashboard Setup |🔶| 40% |
-| Recipe search |⛔️ | 0% |
-| View recipe details | ⛔️ | 0% |
-| Save recipes to cookbook | ⛔️ | 0% |  
-| Create and upload recipes | ⛔️ | 0% |
-| Meal planning features | ⛔️ | 0% |
-| Grocery list generation | ⛔️ | 0% |
-| Nutrition data calculation | ⛔️ | 0% |
-| Mobile responsive design | ⛔️ | 0% |
+| Recipe recommender |⛔️ | 0% |
+| Dietary customization| ⛔️ | 0% |
+| Cooking Assistant | ⛔️ | 0% |  
+| Ingrediant Recognition | ⛔️ | 0% |
+| Meal Planning | ⛔️ | 0% |
 
 This covers some of the major features planned for Recipeek - user accounts, recipe discovery, saving recipes, creating recipes, meal planning tools, nutrition data, and mobile optimization.
 
@@ -43,7 +38,7 @@ Here is an example current project status summary for Recipeek:
 
 ## Current Project Status Summary: 
 
-**AMBER** 
+**Green** 
 
 The core recipe discovery features including user registration, login, homepage, search, and recipe details are complete. The team is now shifting focus to building out additional enhancements like saving recipes, meal planning, and creating user-generated recipes. 
 
