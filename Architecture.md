@@ -24,6 +24,10 @@ The solution will be developed as a cloud-based application, accessible via web 
 ## Container Diagram
 Container diagram displaying the React Native frontend, python and Django backend, AWS dbs, and AWS components.
 
+![container update](https://github.com/Prakhar564/Recipeek/assets/112735692/805677a9-cb74-4454-9c95-6503d3d76e33)
+
+
+
 # Non-Functional Requirements 
 - Usability: Intuitive UI/UX for home cooks with varying technical skill
 - Performance: Real-time recipe matching and guidance
