@@ -18,6 +18,9 @@ The solution will be developed as a cloud-based application, accessible via web 
 - External Services: Includes ingredient recognition services and grocery delivery APIs.
 - Data Storage: Stores recipes, user profiles, preferences, and history.
 
+![context update](https://github.com/Prakhar564/Recipeek/assets/112735692/8b6dda0d-c0e0-4aae-96f1-c0d30cbd7e6d)
+
+
 ## Container Diagram
 Container diagram displaying the React Native frontend, python and Django backend, AWS dbs, and AWS components.
 
