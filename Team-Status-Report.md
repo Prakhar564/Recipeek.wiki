@@ -10,9 +10,9 @@
 | Pending | ⛔️ |
 
 
-**Major Project Feature % completed to date**
 
-Here is an example major feature list for a recipe website project called Recipeek:
+
+
 
 **Major Project Feature % completed to date**
 
