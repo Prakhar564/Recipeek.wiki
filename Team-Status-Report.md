@@ -9,11 +9,6 @@
 | In Progress | 🔶 |
 | Pending | ⛔️ |
 
-
-
-
-
-
 **Major Project Feature % completed to date**
 
 | Feature | Status | Completion Percentage |  
