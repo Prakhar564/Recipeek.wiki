@@ -1,5 +1,5 @@
 # Project Reciepeek Status Update
-## Mid of Sprint 2
+## End of Sprint 1
 ## Date:  2024-03-06 - 2024-03-27
 ## Major Project Feature Summary:
 
@@ -15,20 +15,20 @@
 |-|-|-|
 | User account registration | ✅ | 100% |
 | Login & authentication | ✅ | 100% |
-| Recipe recommender | 30 | 0% |
+| Recipe recommender |⛔️ | 30% |
 | Dietary customization| ⛔️ | 0% |
 | Cooking Assistant | ⛔️ | 0% |  
 | Ingrediant Recognition | ⛔️ | 0% |
 | Meal Planning | ⛔️ | 0% |
 
-This covers some of the major features planned for Recipeek - user accounts, recipe discovery, saving recipes, creating recipes, meal planning tools, nutrition data, and mobile optimization.
 
-The completion percentage indicates those that are done (homepage, search, etc) vs those still pending.
+
 
 
 
 ## Current Project Status Summary:   (indicate here if the overall project is GREEN, AMBER or RED)
 
+Here is an example current project status summary for Recipeek:
 
 ## Current Project Status Summary: 
 
@@ -68,11 +68,11 @@ Here is an example status update for those team members on the Recipeek project:
 
   **Next week:** Assist with designing meal planning features.
 
-* **Yu-Chen**: Setup initial backend infrastructure and database. Built API endpoints for account management.
+* **Yu-Cheng**: Setup initial backend infrastructure and database. Built API endpoints for account management.
   
   **Next week:** Start integrating Ai. 
 
-* **Sijie**: Worked with Yu-Chen on implementing backend authentication and user account APIs.
+* **Sijie**: Worked with Yu-Cheng on implementing backend authentication and user account APIs.
 
   **Next week:** Optimize API response times and expand test coverage.
 
@@ -80,7 +80,7 @@ Here is an example status update for those team members on the Recipeek project:
 
   **Next week:** Automate integration testing and build out the test suite.
 
-* **Shashank**: Add APIs for saving recipes and creating recipes
+* **Shashank**: Setting up the database, for the backend and user profile.
 
   **Next week**: Assisted with frontend development including styling and theme.
 
@@ -88,7 +88,7 @@ Here is an example status update for those team members on the Recipeek project:
 ## Past week team activities:
 Past week team activities:
 1)Daily standup meeting (All members)
-2)Backend planning session (Yu-chen & Sijie) 
+2)Backend planning session (Yu-cheng & Sijie)
 3)Frontend code review (Prakhar & Shashank) 
 4)Integraton testing brainstorm (Sarthak & Prakhar) 
 5)Project sprint planning (All members) 
