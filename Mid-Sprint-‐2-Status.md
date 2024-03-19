@@ -50,8 +50,8 @@ The team is focused on finishing the core recipe functionality including saving 
 We are also conducting integration testing across the front end and backend to catch any issues before launch. Some UI enhancements like a dark mode theme have been implemented as well.
 
 ## Team Goals for the upcoming week: 
-1)Team Goals for the upcoming week:
-2)Complete saving recipes feature frontend and backend
+* **1)** Team Goals for the upcoming week:
+* **2)** Complete saving recipes feature frontend and backend
 3)Finish API endpoints for recipe creation workflow
 4)Expand test coverage for new features
 50Fix bugs identified during integration testing
