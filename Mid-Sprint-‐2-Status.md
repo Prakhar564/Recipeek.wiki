@@ -64,25 +64,25 @@ Here is an example status update for those team members on the Recipeek project:
 
 ## Individual Team Member Status:
 
-* **Prakhar**: Developing homepage, login, registration, and account dashboard functionality. Helped plan project sprints.
+* **Prakhar**: Frontend UI improvements.
 
-  **Next week:** Assist with designing meal planning features.
+  **Next week:** Making UI components for AI chatbot.
 
 * **Yu-Cheng**: Setup initial backend infrastructure and database. Built API endpoints for account management.
   
   **Next week:** Start integrating Ai. 
 
-* **Sijie**: Worked with Yu-Cheng on implementing backend authentication and user account APIs.
+* **Sijie**: Optimize API response times and expand test coverage.
 
-  **Next week:** Optimize API response times and expand test coverage.
+  **Next week:** Connect the google authentication token to the backend.
 
-* **Sarthak**: Started manual testing across implemented frontend and backend components.
+* **Sarthak**: Automate integration testing and build out the test suite.
 
-  **Next week:** Automate integration testing and build out the test suite.
+  **Next week:** Create more test cases.
 
-* **Shashank**: Setting up the database, for the backend and user profile.
+* **Shashank**: Assisted with frontend development including styling and theme.
 
-  **Next week**: Assisted with frontend development including styling and theme.
+  **Next week**: UI improvements for components.
 
 
 ## Past week team activities:
