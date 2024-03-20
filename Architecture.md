@@ -5,7 +5,7 @@ The solution will be developed as a cloud-based application, accessible via web 
 
 # Technology Stack
 - Front-end:React Native
-- Backend: Python, Django
+- Backend: Python, Firebase
 - Hosting: AWS EC2, S3, Lambda
 - Machine Learning: Computer Vision, Language Model
 - APIs: Edamam, spoonacular, Openai
@@ -22,9 +22,8 @@ The solution will be developed as a cloud-based application, accessible via web 
 
 
 ## Container Diagram
-Container diagram displaying the React Native frontend, python and Django backend, AWS dbs, and AWS components.
-
-![container update](https://github.com/Prakhar564/Recipeek/assets/112735692/805677a9-cb74-4454-9c95-6503d3d76e33)
+Container diagram displaying the React Native frontend, python and Firebase backend.
+![image](https://github.com/Prakhar564/Recipeek/assets/112735692/a45959cd-b9f8-4b52-a6c2-dd288c50f817)
 
 
 
