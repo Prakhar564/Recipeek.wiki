@@ -45,18 +45,18 @@ Overall the project remains viable within the timeline if we stay focused on pri
 
 ## Team Status Summary:
 
-The team is focused on finishing the core recipe functionality including saving recipes to user cookbooks and allowing recipe creation. Concurrently, backend team members are adding API endpoints to support these new features.
+The team is focused on improving the pipeline for user experience, currently the API calls are all working in the frontend, but now we are focusing on getting everything to the backend for security purposes. Currently we are focused on getting the openAI api to take in user input and queries the spoonacular API for recipe instructions. These will then be saved into the database for user's future references. 
 
-We are also conducting integration testing across the front end and backend to catch any issues before launch. Some UI enhancements like a dark mode theme have been implemented as well.
+We are also conducting integration testing across the frontend and backend to catch any issues before launch. Some UI enhancements like a dark mode theme have been implemented as well.
 
 ## Team Goals for the upcoming week: 
-* **1)** Team Goals for the upcoming week:
+* **1)** Complete the UI for the AI chatbot.
 * **2)** Complete saving recipes feature frontend and backend
-3)Finish API endpoints for recipe creation workflow
-4)Expand test coverage for new features
-50Fix bugs identified during integration testing
-6)Finalize dark mode theming
-7)Start designing mobile layouts
+* **3)** Connect the spoonacular api with the openAI api through backend.
+* **4)** Expand test coverage for new features.
+* **5)** Fix bugs identified during integration testing.
+* **6)** Finalize dark mode theming.
+* **7)** Start designing mobile layouts.
 
 
 ## Individual Team Member Status:
@@ -82,7 +82,7 @@ Here is an example status update for those team members on the Recipeek project:
 
 * **Shashank**: Assisted with frontend development including styling and theme.
 
-  **Next week**: UI improvements for components.
+  **Next week**: Implementing darkmode for the UI.
 
 
 ## Past week team activities:
