@@ -58,10 +58,6 @@ We are also conducting integration testing across the frontend and backend to ca
 * **6)** Finalize dark mode theming.
 * **7)** Start designing mobile layouts.
 
-
-## Individual Team Member Status:
-Here is an example status update for those team members on the Recipeek project:
-
 ## Individual Team Member Status:
 
 * **Prakhar**: Frontend UI improvements.
