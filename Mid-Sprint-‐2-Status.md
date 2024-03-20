@@ -83,11 +83,11 @@ We are also conducting integration testing across the frontend and backend to ca
 
 ## Past week team activities:
 Past week team activities:
-1)Daily standup meeting (All members)
-2)Backend planning session (Yu-cheng & Sijie)
-3)Frontend code review (Prakhar & Shashank) 
-4)Integraton testing brainstorm (Sarthak & Prakhar) 
-5)Project sprint planning (All members) 
+* **1)** Daily standup meeting (All members)
+* **2)** Backend planning session (Yu-cheng & Sijie)
+* **3)** Frontend code review (Prakhar & Shashank) 
+* **4)** Integraton testing brainstorm (Sarthak & Prakhar) 
+* **5)** Project sprint planning (All members) 
 
 The key activities were daily standups to sync, specialized sessions for backend, frontend, and testing, plus an overall planning meeting for the upcoming sprint.
 
