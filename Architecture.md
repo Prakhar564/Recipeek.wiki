@@ -23,7 +23,7 @@ The solution will be developed as a cloud-based application, accessible via web 
 
 ## Container Diagram
 Container diagram displaying the React Native frontend, python and Firebase backend.
-![image](https://github.com/Prakhar564/Recipeek/assets/112735692/dc1fbcad-4910-49dd-9f5e-65645a61f241)
+![image](https://github.com/Prakhar564/Recipeek/assets/112735692/a434bfd0-7f36-46e1-9a9b-3cc6bad260bb)
 
 
 
