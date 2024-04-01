@@ -20,7 +20,7 @@
 | Cooking Assistant | ⛔️ | 0% |  
 | Ingrediant Recognition | ⛔️ | 0% |
 | Meal Planning | ⛔️ | 0% |
-| Interactive Dashboard and its components | ✅ | 40% |
+| Interactive Dashboard and its components | ✅ | 10% |
 
 
 
