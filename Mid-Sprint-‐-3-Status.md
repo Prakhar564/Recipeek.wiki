@@ -65,9 +65,9 @@ We are also conducting integration testing across the frontend and backend to ca
 
   **Next week:** Making UI components for AI chatbot.
 
-* **Yu-Cheng**: Improvements in integrating Ai.
+* **Yu-Cheng**: Completion of Ai Integration.
   
-  **Next week:** Integrating Ai features with frontend. 
+  **Next week:** Helping Frontend team integrating Ai features with frontend. 
 
 * **Sijie**: Optimize API response times and expand test coverage.
 
@@ -84,17 +84,17 @@ We are also conducting integration testing across the frontend and backend to ca
 
 ## Past week team activities:
 Past week team activities:
-* **1)** Daily standup meeting (All members)
-* **2)** Backend planning session (Yu-cheng & Sijie)
-* **3)** Frontend code review (Prakhar & Shashank) 
-* **4)** Integraton testing brainstorm (Sarthak & Prakhar) 
-* **5)** Project sprint planning (All members) 
+* **1)** Daily standup meeting (All members)(03-31-2024)
+* **2)** Backend planning session (Yu-cheng & Sijie)(03-28-2024)
+* **3)** Frontend code review (Prakhar & Shashank) (03-30-2024)
+* **4)** Integraton testing brainstorm (Sarthak & Prakhar)(03-28-2024) 
+* **5)** Project sprint planning (All members) (03-27-2024)
 
 The key activities were daily standups to sync, specialized sessions for backend, frontend, and testing, plus an overall planning meeting for the upcoming sprint.
 
 ## Team Project Decisions:
 Team Project Decisions:
-Agreed to use React Context API for global state management instead of Redux to simplify the codebase
+Agreed to implement Ai chatbot as the Ai cooking assistant instead of computer vision to simplify the codebase
 Chose to implement recipe scaling based on serving number vs fixed ingredient quantities
 ## Other Comments:
 Other Comments:
