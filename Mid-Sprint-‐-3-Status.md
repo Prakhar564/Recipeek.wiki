@@ -1,6 +1,6 @@
 # Project Reciepeek Status Update
-## End of Sprint 2
-## Date:  2024-03-06 - 2024-03-27
+## Mid of Sprint 3
+## Date:  2024-03-27 - 2024-04-10
 ## Major Project Feature Summary:
 
 | Status | Symbol | 
