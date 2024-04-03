@@ -17,8 +17,8 @@
 | Login & authentication | ✅ | 100% |
 | Recipe recommender |🔶 | 30% |
 | Dietary customization| ⛔️ | 0% |
-| Cooking Assistant | ⛔️ | 60% |  
-| Ingrediant Recognition | ⛔️ | 60% |
+| Cooking Assistant | 🔶 | 60% |  
+| Ingrediant Recognition | 🔶 | 60% |
 | Meal Planning | ⛔️ | 0% |
 | Interactive Dashboard and its components | ✅ | 40% |
 
@@ -53,11 +53,11 @@ We are also conducting integration testing across the frontend and backend to ca
 ## Team Goals for the upcoming week: 
 * **1)** Complete the UI for the AI chatbot.
 * **2)** Complete saving recipes feature frontend and backend
-* **3)** Connect the spoonacular api with the openAI api through backend.
+* **3)** Start designing mobile layouts.
 * **4)** Expand test coverage for new features.
 * **5)** Fix bugs identified during integration testing.
 * **6)** Finalize dark mode theming.
-* **7)** Start designing mobile layouts.
+
 
 ## Individual Team Member Status:
 
