@@ -18,7 +18,7 @@
 | Recipe recommender |🔶 | 60% |
 | Cooking Assistant | 🔶 | 60% |  
 | Ingrediant Recognition | 🔶 | 60% |
-| Interactive Dashboard and its components | ✅ | 40% |
+| Interactive Dashboard and its components | 🔶 | 40% |
 
 
 
