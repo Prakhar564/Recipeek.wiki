@@ -17,8 +17,8 @@
 | Login & authentication | ✅ | 100% |
 | Recipe recommender |🔶 | 30% |
 | Dietary customization| ⛔️ | 0% |
-| Cooking Assistant | ⛔️ | 0% |  
-| Ingrediant Recognition | ⛔️ | 0% |
+| Cooking Assistant | ⛔️ | 60% |  
+| Ingrediant Recognition | ⛔️ | 60% |
 | Meal Planning | ⛔️ | 0% |
 | Interactive Dashboard and its components | ✅ | 40% |
 
