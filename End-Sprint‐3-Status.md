@@ -41,7 +41,7 @@ In short, our priority is to address the current disconnects, streamline our col
 
 ## Team Status Summary:
 
-Our team is currently in a phase of recalibration and focused effort to overcome recent challenges. With the core infrastructure of our app solidly in place, we're now tackling the complexities of integrating advanced functionalities like recipe saving and meal planning. Recent scheduling conflicts have prompted a thorough reassessment of our project timelines and priorities, highlighting the need for a more synchronized approach to our development work.
+Our team is currently in a phase of recalibration and focused effort to overcome recent challenges. With the core infrastructure of our app solidly in place, we're now tackling the integration of these infrastructures. Recent scheduling conflicts have prompted a thorough reassessment of our project timelines and priorities, highlighting the need for a more synchronized approach to our development work.
 
 Leveraging API Documentation: The completion of our API documentation marks a significant milestone. This resource is now central to our efforts, guiding the integration of disparate app components into a seamless user experience.
 
@@ -93,9 +93,10 @@ The key activities were daily standups to sync, specialized sessions for backend
 ## Team Project Decisions:
 Team Project Decisions:
 To get the core features ready, and make sure the pipeline is connected and working as intended.
+Begin technical documentation for all work done to the project.
 
 ## Other Comments:
 Other Comments:
-As we continue to make steady progress on our project, the team remains optimistic and motivated. With the core features getting close to being fully implemented, we're excited to finish our goals, and we aim to enrich our application with innovative and user-friendly features.
+The completion of our core features lays a strong foundation for the next phases of development. We're keenly focused on overcoming current challenges and enhancing our app with the engaging and intuitive functionalities we envision.
 
 
