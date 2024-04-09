@@ -1,5 +1,5 @@
 # Project Reciepeek Status Update
-## Mid of Sprint 3
+## End of Sprint 3
 ## Date:  2024-03-27 - 2024-04-10
 ## Major Project Feature Summary:
 
