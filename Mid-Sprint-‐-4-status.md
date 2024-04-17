@@ -15,9 +15,9 @@
 |-|-|-|
 | User account registration | ✅ | 100% |
 | Login & authentication | ✅ | 100% |
-| Recipe recommender |🔶 | 90% |
+| Recipe recommender |✅  | 100% |
 | Cooking Assistant | 🔶 | 90% |  
-| Ingrediant Recognition | 🔶 | 90% |
+| Ingrediant Recognition | ✅  | 100% |
 | Interactive Dashboard and its components | 🔶 | 90% |
 
 
