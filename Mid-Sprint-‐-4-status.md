@@ -15,10 +15,10 @@
 |-|-|-|
 | User account registration | ✅ | 100% |
 | Login & authentication | ✅ | 100% |
-| Recipe recommender |🔶 | 80% |
-| Cooking Assistant | 🔶 | 80% |  
-| Ingrediant Recognition | 🔶 | 60% |
-| Interactive Dashboard and its components | 🔶 | 60% |
+| Recipe recommender |🔶 | 90% |
+| Cooking Assistant | 🔶 | 90% |  
+| Ingrediant Recognition | 🔶 | 90% |
+| Interactive Dashboard and its components | 🔶 | 90% |
 
 
 
@@ -60,13 +60,13 @@ We're optimistic about our path forward. The measures we're putting in place are
 
 ## Individual Team Member Status:
 
-* **Prakhar**: Dashboard UI improvements.
+* **Prakhar**: Improving UI components for dashboard.
 
-  **Next week:** Improving UI components for dashboard.
+  **Next week:** Finalizing project.
 
-* **Yu-Cheng**: Created API documentation for all APIs, including all endpoint JSON responses for GET, and JSON body requests for POST requests.
+* **Yu-Cheng**: Finalize the pipeline for project.
   
-  **Next week:** Finalize the pipeline for project. 
+  **Next week:** Finalizing project. 
 
 * **Sijie**: Optimize API response times and expand test coverage.
 
@@ -76,17 +76,17 @@ We're optimistic about our path forward. The measures we're putting in place are
 
   **Next week:** Fix automate integration testing.
 
-* **Shashank**: Implementing darkmode for the Dashboard.
+* **Shashank**: Frontend UI bug fix.
 
-  **Next week**: Frontend UI bug fix.
+  **Next week**:Finalizing project .
 
 
 ## Past week team activities:
 Past week team activities:
-* **1)** Daily standup meeting (All members)(04-08-2024)
-* **2)** Frontend code review (Prakhar & Shashank) (04-07-2024)
-* **3)** Integraton testing (Sarthak & Prakhar)(04-07-2024) 
-* **4)** Project sprint planning (All members) (04-08-2024)
+* **1)** Daily standup meeting (All members)(04-11-2024)
+* **2)** Frontend code review (Prakhar & Shashank) (04-11-2024)
+* **3)** Integraton testing (Sarthak & Prakhar)(04-013-2024) 
+* **4)** Project sprint planning (All members) (04-15-2024)
 
 The key activities were daily standups to sync, specialized sessions for backend, frontend, and testing, plus an overall planning meeting for the upcoming sprint.
 
