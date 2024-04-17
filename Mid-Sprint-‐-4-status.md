@@ -62,11 +62,11 @@ We're optimistic about our path forward. The measures we're putting in place are
 
 * **Prakhar**: Improving UI components for dashboard.
 
-  **Next week:** Finalizing project.
+  **Next week:** Finalizing UI components.
 
 * **Yu-Cheng**: Finalize the pipeline for project.
   
-  **Next week:** Finalizing project. 
+  **Next week:** Checking on Ingrediants part of the API  . 
 
 * **Sijie**: Optimize API response times and expand test coverage.
 
@@ -78,7 +78,7 @@ We're optimistic about our path forward. The measures we're putting in place are
 
 * **Shashank**: Frontend UI bug fix.
 
-  **Next week**:Finalizing project .
+  **Next week**:Preparing presentation.
 
 
 ## Past week team activities:
