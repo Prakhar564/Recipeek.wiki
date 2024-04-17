@@ -72,9 +72,9 @@ We're optimistic about our path forward. The measures we're putting in place are
 
   **Next week:** Continue optimizing API response times and expand test coverage.
 
-* **Sarthak**: Automate integration testing and build out the test suite.
+* **Sarthak**: Configure Cypress e2e testing.
 
-  **Next week:** Fix automate integration testing.
+  **Next week:** Write more test cases for cypress e2e testing and finalizing the project.
 
 * **Shashank**: Frontend UI bug fix.
 
