@@ -74,7 +74,7 @@ We're optimistic about our path forward. The measures we're putting in place are
 
 * **Sarthak**: Configure Cypress e2e testing.
 
-  **Next week:** Write more test cases for cypress e2e testing and finalizing the project.
+  **Next week:** Write more test cases for cypress e2e testing and Prepare a presentation.
 
 * **Shashank**: Frontend UI bug fix.
 
