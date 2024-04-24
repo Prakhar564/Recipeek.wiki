@@ -60,7 +60,7 @@ CircleCI is a popular CI/CD platform that automates software build, testing, and
 
 5. Version Control Integration: Use CircleCI's version control integration to monitor changes to the config.yml file and ensure that any updates are reflected in the CI/CD pipeline.
 
-## Cypress E2E Testing:
+## 3. Cypress E2E Testing:
 
 Cypress is a modern JavaScript-based end-to-end testing framework that lets developers define, execute, and debug tests right in the browser. It provides numerous benefits for E2E testing:
 
