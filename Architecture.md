@@ -18,7 +18,8 @@ The solution will be developed as a cloud-based application, accessible via web 
 - External Services: Includes ingredient recognition services and grocery delivery APIs.
 - Data Storage: Stores recipes, user profiles, preferences, and history.
 
-![context update](https://github.com/Prakhar564/Recipeek/assets/112735692/8b6dda0d-c0e0-4aae-96f1-c0d30cbd7e6d)
+![image](https://github.com/Prakhar564/Recipeek/assets/42628546/312faf39-d578-4787-8b5c-ba46de8ae3c1)
+
 
 
 ## Container Diagram
