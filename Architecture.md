@@ -5,10 +5,10 @@ The solution will be developed as a cloud-based application, accessible via web 
 
 # Technology Stack
 - Front-end:React Native
-- Backend: Python, Firebase
-- Hosting: AWS EC2, S3, Lambda
-- Machine Learning: Computer Vision, Language Model
-- APIs: Edamam, spoonacular, Openai
+- Backend: Python, RDS
+- Hosting: AWS EC2
+- Machine Learning: Language Model
+- APIs: Spoonacular, Openai
 
 # Solution Design
 
