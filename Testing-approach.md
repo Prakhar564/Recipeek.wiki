@@ -82,7 +82,7 @@ Cypress is a modern JavaScript-based end-to-end testing framework that lets deve
 
 4. Assertions: To verify expected outcomes and application states, use Cypress' built-in assertion library or a popular assertion library like as Chai.
 
-###Testing Results and Reporting
+### Testing Results and Reporting
 
 Tracking and reporting test results:
 
