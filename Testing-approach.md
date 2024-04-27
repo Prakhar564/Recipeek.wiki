@@ -41,6 +41,9 @@ Exploratory testing is a method of software testing in which testers explore the
 ### Notable Findings and Insights:
 
 1. User Interface issues: We discovered inconsistencies in UI components across different browsers, which could lead to usability concerns for end users.
+2. Turning on dark mode changes the 'Welcome to Recipeek' font color as well.
+3. On searching for any recipe, instructions are not visible.[Resolved]
+4. Page routing: Cannot access the homepage when on the login page or registration page.[Resolved] 
 
 ## 2. CircleCI Integration
 
@@ -70,7 +73,7 @@ Cypress is a modern JavaScript-based end-to-end testing framework that lets deve
 
 3. Powerful API:Cypress provides a powerful API for interacting with web elements, making it simple to replicate user interactions and validate application behavior.
 
-4. Real-time Debugging: Cypress's built-in test runner enables developers to debug tests in real time, allowing for faster issue discovery and resolution.
+4. Real-time Debugging: Cypress's built-in test runner enables developers to debug tests in real-time, allowing for faster issue discovery and resolution.
 
 ### Writing and structuring E2E tests using Cypress:
 
@@ -78,9 +81,9 @@ Cypress is a modern JavaScript-based end-to-end testing framework that lets deve
 
 2. The Describe-It Pattern: Define test suites and individual test cases using Cypress's describe and it functions.
 
-3. Reusable Commands: Create custom commands or helper functions to encapsulate repetitive actions and assertions, hence improving code reusability and maintenance.
+3. Reusable Commands: Create custom commands or helper functions to encapsulate repetitive actions and assertions, improving code reusability and maintenance.
 
-4. Assertions: To verify expected outcomes and application states, use Cypress' built-in assertion library or a popular assertion library like as Chai.
+4. Assertions: To verify expected outcomes and application states, use Cypress' built-in assertion library or a popular assertion library like Chai.
 
 ### Testing Results and Reporting
 
